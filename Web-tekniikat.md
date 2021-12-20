@@ -1,0 +1,2 @@
+## Repositorion sisältö
+Tähän repositorioon on koottu Web-tekniikat -kurssin harjoituksia, joka sisältyy Oulun ammattikorkeakoulun tietojenkäsittelyn tutkinto-ohjelmaan. Tunneilla tehtyjen harjoitusten lisäksi repositorioon on lisätty kurssilla itsenäisesti tehtyjä tehtäviä. Itsenäisesti tehtyjä tehtäviä ovat Bootstrapin avulla toteutetut sivut, joissa on käytetty myös SASSia. JavaScript tehtävä sisältäen UI-suunnitelman. Tehtävässä on haettu sivulle tietoja REST-palvelusta.
